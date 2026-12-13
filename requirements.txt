@@ -1,0 +1,4 @@
+# Tested together with Python 3.12
+numpy==2.3.5
+scikit-learn==1.8.0
+matplotlib==3.10.8

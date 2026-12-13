@@ -1,0 +1,3 @@
+record_id,title,doi,abstract,ai_decision
+DEMO001,Synthetic example: monitoring suspended sediment,,Turbidity was checked against local measurements of suspended sediment.,Tested signal
+DEMO002,Synthetic example: background context,,The fictional study describes artisanal mining.,No early-warning evidence
