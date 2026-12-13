@@ -15,8 +15,10 @@ The included CSVs are fictional. This demo runs the audit, builds a term map,
 and checks how records are selected for review. It does not require a Dimensions
 account, an Ollama server, or original papers.
 
+**Prerequisite: Python 3.12.** This demo was tested with Python 3.12.
+
 ```sh
-python -m venv .venv
+python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 python scripts/dimensions_day1.py examples/synthetic_dimensions.csv --out outputs/demo-audit
