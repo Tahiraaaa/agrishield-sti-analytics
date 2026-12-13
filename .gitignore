@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+outputs/
+data/
+.env
+.DS_Store
+*.pdf
+*.csv
+!examples/*.csv
