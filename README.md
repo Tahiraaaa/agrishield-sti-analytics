@@ -2,9 +2,7 @@
 
 Assessment of published evidence on whether monitoring signals can help field
 teams decide where or when to sample rivers affected by gold mining. The
-Saramacca River in Suriname is the proposed study context. This work sample
-documents a pilot analysis; it does not establish that an early warning system
-works or represent an official FAO position.
+Saramacca River in Suriname is the proposed study context. The analysis identifies approaches that could be tested there; it does not establish that an early warning system would work.
 
 **Project:** Tahira Nicole Ashruf. **Corpus:** 691 Dimensions records (2015–2026).
 Local Qwen3:8B screening shortlisted 13 records for full-text review, covering
