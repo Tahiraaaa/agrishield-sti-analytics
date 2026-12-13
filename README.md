@@ -55,7 +55,7 @@ output directory on each run.
    an excerpt match alone does not establish that the paper supports the claim.
 
 The original Dimensions exports, licensed abstracts and paper PDFs, generated
-evidence ledgers, internal FAO working materials and data-derived term map are
+evidence ledgers, internal project materials and data-derived term map are
 not redistributed here. Reproducing the original analysis requires access to
 the original inputs. The synthetic demo reproduces the workflow, not the pilot's
 numerical results.
