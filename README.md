@@ -15,10 +15,9 @@ The map shows which terms appeared together in the titles and available
 abstracts of the 691 Dimensions records before screening. Colours indicate
 clusters of related terms.
 
-[Download the interactive map (HTML)](https://github.com/Tahiraaaa/agrishield-sti-analytics/raw/refs/heads/main/bib_map_output/agrishield_bib_map.html)
+[Explore the interactive map](https://tahiraaaa.github.io/agrishield-sti-analytics/bib_map_output/agrishield_bib_map.html)
 
-Open the downloaded file in a browser. Hover over or select a circle to see
-which terms occur alongside it.
+Hover over or select a circle to see which terms occur alongside it.
 
 ![Term co-occurrence map of research on gold mining and river monitoring](bib_map_output/agrishield_bib_map.png)
 
