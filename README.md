@@ -9,6 +9,19 @@ Local Qwen3:8B screening shortlisted 13 records for full-text review, covering
 12 distinct studies. Four studies were then checked against their original PDFs.
 See the [evidence brief](docs/evidence-brief.md) for the findings and limitations.
 
+## Explore the research landscape
+
+The map shows which terms appeared together in the titles and available
+abstracts of the 691 Dimensions records before screening. Colours indicate
+clusters of related terms.
+
+[Download the interactive map (HTML)](https://github.com/Tahiraaaa/agrishield-sti-analytics/raw/refs/heads/main/bib_map_output/agrishield_bib_map.html)
+
+Open the downloaded file in a browser. Hover over or select a circle to see
+which terms occur alongside it.
+
+![Term co-occurrence map of research on gold mining and river monitoring](bib_map_output/agrishield_bib_map.png)
+
 ## Try the demo
 
 The included CSVs are fictional. This demo runs the audit, builds a term map,
@@ -57,7 +70,7 @@ output directory on each run.
    an excerpt match alone does not establish that the paper supports the claim.
 
 The original Dimensions exports, licensed abstracts and paper PDFs, generated
-evidence ledgers, internal project materials and data-derived term map are
+evidence ledgers and internal project materials are
 not redistributed here. Reproducing the original analysis requires access to
 the original inputs. The synthetic demo reproduces the workflow, not the pilot's
 numerical results.
